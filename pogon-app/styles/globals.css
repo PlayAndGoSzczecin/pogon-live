@@ -1,0 +1,9 @@
+
+body { margin:0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:#0a0e1a; color:#fff }
+.container { max-width: 480px; margin:0 auto; padding:20px }
+.card { background:#141b2d; border-radius:16px; padding:16px; margin-bottom:16px; border:1px solid #1e2a44 }
+h1 { color:#c8102e; text-align:center }
+button { background:#c8102e; color:white; border:none; padding:12px 20px; border-radius:10px; font-weight:600; width:100%; cursor:pointer }
+button:disabled { opacity:0.5 }
+.score { font-size:48px; font-weight:800; text-align:center; margin:10px 0 }
+.badge { display:inline-block; background:#c8102e; padding:4px 10px; border-radius:20px; font-size:12px; margin-right:6px }

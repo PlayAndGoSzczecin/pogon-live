@@ -1,0 +1,1 @@
+# Pogoń Szczecin App
